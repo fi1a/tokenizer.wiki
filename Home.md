@@ -9,8 +9,8 @@
 
 И абстрактные классы:
 
-* Fi1a\Tokenizer\AToken - токен реализующий интерфейс IToken;
-* Fi1a\Tokenizer\ATokenizer - класс реализующий интерфейс ITokenizer.
+* Fi1a\Tokenizer\AToken - токен, реализующий интерфейс IToken;
+* Fi1a\Tokenizer\ATokenizer - класс, реализующий интерфейс ITokenizer.
 
 В библиотеке имеются следующие лексические анализаторы для разбора:
 
